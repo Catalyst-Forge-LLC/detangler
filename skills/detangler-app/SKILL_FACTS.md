@@ -2,7 +2,7 @@
 skill_facts_version: "0.1.0"
 name: Detangler App
 developer: Catalyst Forge
-version: 0.1.35
+version: 0.1.36
 status: active
 license: MIT
 kind: cursor-skill
@@ -46,7 +46,7 @@ credits:
 | | |
 |---|---|
 | **Developer** | Catalyst Forge |
-| **Version** | 0.1.35 |
+| **Version** | 0.1.36 |
 | **Status** | active |
 | **License** | MIT |
 | **Kind** | cursor-skill |
