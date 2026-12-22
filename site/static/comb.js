@@ -1,5 +1,5 @@
 // Drag the comb: strands behind it lie straight, strands ahead stay tangled.
-// The page is complete without this file; it opens with the comb part way through.
+// The menu changes the draft. The page is complete without this file; it opens with the comb part way through.
 const scene = document.querySelector('.comb');
 if (scene) {
 	const slider = scene.querySelector('input');
@@ -8,7 +8,9 @@ if (scene) {
 	const reference = scene.querySelector('.ref textPath');
 	const comb = scene.querySelector('.strands img');
 	const message = scene.querySelector('.drag p');
-	const before = { reference: reference.textContent, message: message.textContent };
+	const lines = [...scene.querySelectorAll('textPath')];
+	const menu = scene.querySelector('select');
+	const drafts = JSON.parse(scene.dataset.drafts);
 	const rows = [58, 140, 222, 304, 386];
 	const sway = [2.6, 0.9, 3.1, -2.4, -2.1];
 	let combed = false;
@@ -24,6 +26,13 @@ if (scene) {
 		return d;
 	};
 
+	const write = () => {
+		const draft = drafts[menu.value];
+		lines.forEach((line, i) => { line.textContent = draft.lines[i]; });
+		reference.textContent = combed ? draft.reference : draft.lines[0];
+		message.textContent = combed ? draft.repaired : draft.broken;
+	};
+
 	const draw = () => {
 		const combX = 150 + slider.value * 11.5;
 		strands.forEach((path, i) => path.setAttribute('d', strand(i, combX)));
@@ -33,9 +42,12 @@ if (scene) {
 		combed = done;
 		scene.classList.toggle('combed', done);
 		link.setAttribute('d', `M104 46C40 46 40 ${done ? 292 : 128} 104 ${done ? 292 : 128}`);
-		reference.textContent = done ? scene.dataset.reference : before.reference;
-		message.textContent = done ? scene.dataset.message : before.message;
+		write();
 	};
 	slider.addEventListener('input', draw);
+	menu.addEventListener('change', write);
+	// On a phone the drawing is wider than the screen, so start with the comb near the right edge.
+	if (matchMedia('(max-width: 40rem)').matches) slider.value = 62;
+	write();
 	draw();
 }

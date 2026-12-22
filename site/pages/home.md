@@ -13,7 +13,10 @@ order: 0
 <p><small>Review leaves the source unchanged. A separate skill applies the findings you name.</small></p>
 </div>
 </div>
-<div class="comb" data-reference="See “How we invalidate” if you need the hook itself." data-message="Repaired. The line now names the section that holds the hook.">
+<div class="comb" data-drafts='{"wedding": {"lines": ["See Section 5 for the rain plan.", "5. Parking. Leave cars in the lower field, not on the lane by the barn, so the caterers can turn.", "The ceremony starts at 4:00 on the lawn. Ask guests to be seated by a quarter to, please.", "6. If it rains. Move the chairs into the barn at noon. Ben has the key to the side door.", "7. Recap. The ceremony starts at 4:30 on the lawn. The rest of this section repeats the first."], "reference": "See “If it rains” for the rain plan.", "broken": "Broken reference. Section 5 is now “Parking”. The rain plan moved to “If it rains”.", "repaired": "Repaired. The line now names the section that holds the rain plan."}, "handbook": {"lines": ["See Section 5 if a child feels ill.", "5. Snacks. Check the allergy list on the kitchen door before you open anything at all.", "Pick-up ends at 5:30 every weekday. Two adults stay until the last child has gone home.", "6. If a child is ill. Call the family first, then sit with the child in the quiet room.", "7. Recap. Pick-up ends at 6:00 every weekday. The rest of this section repeats the first."], "reference": "See “If a child is ill” for what to do.", "broken": "Broken reference. Section 5 is now “Snacks”. The advice moved to “If a child is ill”.", "repaired": "Repaired. The line now names the section that helps."}, "hook": {"lines": ["See Section 5 if you need the hook itself.", "5. Why we wait. There are three reasons to wait before shipping the hook change. Current readers still resolve the old key.", "The retry window on the writer path is 30 seconds after a failed invalidation. Support still quotes the previous timeout.", "6. How we invalidate. After every durable write the process calls the invalidation hook. CacheHook is the name of that hook.", "7. Recap. The retry window on the writer path is 90 seconds after a failed invalidation. The rest of this recap is furniture."], "reference": "See “How we invalidate” if you need the hook itself.", "broken": "Broken reference. Section 5 is now “Why we wait”. The hook moved to “How we invalidate”.", "repaired": "Repaired. The line now names the section that holds the hook."}}'>
+<div class="demo-bar">
+<label class="picker">Comb <select><option value="wedding">A wedding plan</option><option value="handbook">A volunteer handbook</option><option value="hook">A technical note</option></select></label>
+</div>
 <div class="strands">
 <svg viewBox="0 0 1440 440" aria-hidden="true">
 <path class="link" d="M104 46C40 46 40 128 104 128"/>
@@ -22,17 +25,17 @@ order: 0
 <path class="strand" id="strand-2" d="M0 222.0L20 222.0L40 222.0L60 222.0L80 222.0L100 222.0L120 222.0L140 222.0L160 222.0L180 222.0L200 222.0L220 222.0L240 222.0L260 222.0L280 222.0L300 222.0L320 222.0L340 222.0L360 222.0L380 222.0L400 222.0L420 222.0L440 222.0L460 222.0L480 222.0L500 222.0L520 222.0L540 222.0L560 222.0L580 222.0L600 222.0L620 222.0L640 222.0L660 222.0L680 222.0L700 222.0L720 222.0L740 222.0L760 222.0L780 222.0L800 220.5L820 216.0L840 209.2L860 200.9L880 191.6L900 181.7L920 171.6L940 162.1L960 154.3L980 149.5L1000 149.1L1020 154.5L1040 166.1L1060 183.9L1080 206.5L1100 231.6L1120 257.3L1140 282.2L1160 305.1L1180 324.6L1200 339.9L1220 350.2L1240 355.5L1260 356.0L1280 352.4L1300 345.7L1320 337.2L1340 328.1L1360 319.6L1380 312.7L1400 308.0L1420 305.9L1440 306.3L1460 308.6L1480 312.2L1500 316.1"/>
 <path class="strand" id="strand-3" d="M0 304.0L20 304.0L40 304.0L60 304.0L80 304.0L100 304.0L120 304.0L140 304.0L160 304.0L180 304.0L200 304.0L220 304.0L240 304.0L260 304.0L280 304.0L300 304.0L320 304.0L340 304.0L360 304.0L380 304.0L400 304.0L420 304.0L440 304.0L460 304.0L480 304.0L500 304.0L520 304.0L540 304.0L560 304.0L580 304.0L600 304.0L620 304.0L640 304.0L660 304.0L680 304.0L700 304.0L720 304.0L740 304.0L760 304.0L780 304.0L800 304.1L820 304.2L840 303.8L860 303.0L880 302.1L900 301.7L920 302.4L940 304.6L960 308.0L980 312.0L1000 315.4L1020 316.5L1040 314.0L1060 306.9L1080 295.3L1100 279.7L1120 261.2L1140 240.7L1160 219.7L1180 199.6L1200 181.6L1220 166.9L1240 156.4L1260 150.4L1280 149.1L1300 151.9L1320 158.1L1340 166.7L1360 176.8L1380 187.1L1400 196.9L1420 205.5L1440 212.6L1460 218.2L1480 222.9L1500 227.3"/>
 <path class="strand" id="strand-4" d="M0 386.0L20 386.0L40 386.0L60 386.0L80 386.0L100 386.0L120 386.0L140 386.0L160 386.0L180 386.0L200 386.0L220 386.0L240 386.0L260 386.0L280 386.0L300 386.0L320 386.0L340 386.0L360 386.0L380 386.0L400 386.0L420 386.0L440 386.0L460 386.0L480 386.0L500 386.0L520 386.0L540 386.0L560 386.0L580 386.0L600 386.0L620 386.0L640 386.0L660 386.0L680 386.0L700 386.0L720 386.0L740 386.0L760 386.0L780 386.0L800 385.8L820 385.3L840 384.6L860 383.5L880 381.2L900 376.9L920 369.5L940 358.2L960 342.5L980 323.0L1000 300.9L1020 278.2L1040 257.7L1060 242.2L1080 233.9L1100 233.0L1120 237.2L1140 246.0L1160 258.6L1180 273.9L1200 290.8L1220 307.9L1240 324.2L1260 338.8L1280 351.3L1300 361.4L1320 369.3L1340 375.7L1360 381.2L1380 386.8L1400 393.2L1420 401.1L1440 411.0L1460 422.9L1480 436.5L1500 451.2"/>
-<text class="ref" dy="-9"><textPath href="#strand-0" startOffset="116">See Section 5 if you need the hook itself.</textPath></text>
-<text dy="-9"><textPath href="#strand-1" startOffset="116">5. Why we wait. There are three reasons to wait before shipping the hook change. Current readers still resolve the old key.</textPath></text>
-<text dy="-9"><textPath href="#strand-2" startOffset="116">The retry window on the writer path is 30 seconds after a failed invalidation. Support still quotes the previous timeout.</textPath></text>
-<text dy="-9"><textPath href="#strand-3" startOffset="116">6. How we invalidate. After every durable write the process calls the invalidation hook. CacheHook is the name of that hook.</textPath></text>
-<text dy="-9"><textPath href="#strand-4" startOffset="116">7. Recap. The retry window on the writer path is 90 seconds after a failed invalidation. The rest of this recap is furniture.</textPath></text>
+<text class="ref" dy="-9"><textPath href="#strand-0" startOffset="116">See Section 5 for the rain plan.</textPath></text>
+<text dy="-9"><textPath href="#strand-1" startOffset="116">5. Parking. Leave cars in the lower field, not on the lane by the barn, so the caterers can turn.</textPath></text>
+<text dy="-9"><textPath href="#strand-2" startOffset="116">The ceremony starts at 4:00 on the lawn. Ask guests to be seated by a quarter to, please.</textPath></text>
+<text dy="-9"><textPath href="#strand-3" startOffset="116">6. If it rains. Move the chairs into the barn at noon. Ben has the key to the side door.</textPath></text>
+<text dy="-9"><textPath href="#strand-4" startOffset="116">7. Recap. The ceremony starts at 4:30 on the lawn. The rest of this section repeats the first.</textPath></text>
 </svg>
 <img src="/art/comb.webp" alt="" width="911" height="737">
 </div>
 <div class="drag">
-<label>Drag to comb the draft<input type="range" min="0" max="100" value="55"></label>
-<p aria-live="polite">Broken reference. Section 5 is now “Why we wait”. The hook moved to “How we invalidate”.</p>
+<label>Drag the comb through the draft<input type="range" min="0" max="100" value="55"></label>
+<p aria-live="polite">Broken reference. Section 5 is now “Parking”. The rain plan moved to “If it rains”.</p>
 </div>
 </div>
 </section>
@@ -107,6 +110,6 @@ Detangler is a structural pass. You can finish a review without other products.
 
 Grammar, tone, lint, and file cleanup stay out.
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.
 
 <script src="/comb.js" defer></script>

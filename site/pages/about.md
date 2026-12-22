@@ -21,4 +21,4 @@ The knots come from editing. A draft or a program, many passes, more than one pa
 | Site | detangler.dev |
 | GitHub | [Catalyst-Forge-LLC/detangler](https://github.com/Catalyst-Forge-LLC/detangler) |
 
-Maintained by [Catalyst Forge LLC](https://www.catalystforge.com). MIT licensed.
+Maintained by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT licensed.
